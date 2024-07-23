@@ -29,6 +29,6 @@ Here is a list of key methods that can be quickly integrated into your web build
 	- [showSearch](UI#showSearch)
 	- [show_youtube](UI#show_youtube)
 - The method used to process and display data
-	- [icon](#icon)
-	- [convertISOToLocalDatetime](#convertISOToLocalDatetime)
-	- [convertLocalDatetimeToISO](#convertLocalDatetimeToISO)
+	- [icon](CR-Data#icon)
+	- [convertISOToLocalDatetime](CR-Data#convertISOToLocalDatetime)
+	- [convertLocalDatetimeToISO](CR-Data#convertLocalDatetimeToISO)
