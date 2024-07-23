@@ -1,4 +1,4 @@
-# Carrot Framework for Web Apps
+## Carrot Framework for Web Apps
 
 Carrot Framework is a tool designed to support various functions for web applications.
 
