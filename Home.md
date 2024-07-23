@@ -35,7 +35,7 @@ Here is a list of key methods that can be quickly integrated into your web build
 	- [download](Dev#download)
 	- [sortKeys](Dev#sortKeys)
 	- [setVer](Dev#setVer)
-        - [replaceDriveUrl](Dev#replaceDriveUrl)
+      - [replaceDriveUrl](Dev#replaceDriveUrl)
 - Methods of interaction interface with user
 	- [add_btn_top](UI#add_btn_top)
 	- [share](UI#share)
