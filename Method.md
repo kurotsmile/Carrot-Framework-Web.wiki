@@ -1,6 +1,6 @@
 Here is a list of key methods that can be quickly integrated into your web building process
 - Programming support
-	- [loadJs](#loadJs)
+	- [loadJs](Programming-support#loadjs)
 	- [arg](#arg)
 	- [goto](#go_to)
 	- [top](#top)
