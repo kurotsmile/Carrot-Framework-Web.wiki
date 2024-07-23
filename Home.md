@@ -8,6 +8,18 @@ Carrot-Framework-Web is a web application JavaScript support tool designed to en
 
 `Carrot.js` is the main file of this framework. It initializes the framework and provides global access to its functionalities.
 
+# Installation 
+Clone the project into your project and pay attention to the path, you should not change the structure or name of the Carrot-Framework-Web folder
+
+`<script src="Carrot-Framework-Web/Carrot.js"></script>`
+
+# Global Variable
+```javascript
+$(document).ready(function(){
+    cr.onLoad();
+});
+```
+
 # Method
 Here is a list of key methods that can be quickly integrated into your web building process
 - Programming support
