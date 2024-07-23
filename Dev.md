@@ -283,3 +283,12 @@ Sets the version to avoid cache memory issues.
 			- font/woff2: Web Open Font Format 2 (WOFF2)
 			- font/ttf: TrueType Font (TTF)
 			- font/otf: OpenType Font (OTF)
+
+# get_json
+
+Phương thức tải dữ liệu json từ một địa chỉ url, nếu tải thành công thì trả về data với kiểu json, nếu không thành công hàm act_fail sẽ được gọi
+
+> `cr`.**get_json**(url, act_done, act_fail = null) 
+
+- Tham số 
+  -  `url` (string) : Địa chỉ url dẫn tới dữ liệu json
