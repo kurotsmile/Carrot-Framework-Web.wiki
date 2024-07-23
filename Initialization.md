@@ -2,15 +2,14 @@ Clone the project into your project and pay attention to the path, you should no
 
 `<script src="Carrot-Framework-Web/Carrot.js"></script>`
 
-**Global Variable**
-### Global Variable
+# Global Variable
 ```javascript
 $(document).ready(function(){
     cr.onLoad();
 });
 ```
 
-## Methods
+# Methods
 
 Here is a list of key methods that can be quickly integrated into your web building process
 - Programming support
