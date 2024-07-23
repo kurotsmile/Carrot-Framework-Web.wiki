@@ -1,4 +1,4 @@
-### loadJs
+# loadJs
 `cr`.loadJs(path_js, obj_call, func_call = "show")
 
 Dynamically loads a JavaScript file and executes a specified function. Phương thức này giúp thêm các thư viện , class, function javascript khi cần thiết để tránh quá trình tải lâu và dư thừa dữ liệu nạp lúc khởi tạo
@@ -11,14 +11,14 @@ Dynamically loads a JavaScript file and executes a specified function. Phương 
 cr.loadJs('path/to/script.js', window, 'initialize');
 ```
 
-### add_btn_top
+# add_btn_top
 Adds a button at the top of the web app.
 
 ```javascript
     cr.add_btn_top();
 ```
 
-### paste
+# paste
 Pastes the content.
 
 > `cr`.**paset**(emp)
@@ -31,7 +31,7 @@ Pastes the content.
     cr.paste(emp);
 ```
 
-### copy
+# copy
 
 Copies the content.
 
@@ -44,7 +44,7 @@ Copies the content.
     cr.copy("#input_va");
 ```
 
-### share
+# share
 
 Shares the specified URL with an optional title and tip.
 
@@ -68,7 +68,7 @@ cr.share('http://example.com','Web Example','Visit now');
 ```
 
 
-### limitItem
+# limitItem
 
 Limits the number of items in an array to the specified length.
 
@@ -83,7 +83,7 @@ Limits the number of items in an array to the specified length.
 	cr.limitItem(code,2); //return c#,javascript,java
 ```
 
-### shuffle
+# shuffle
 
 Shuffles the items in an array randomly.
 
@@ -92,7 +92,7 @@ Shuffles the items in an array randomly.
 - Parameters
 	- `array` (Array):  The array to zhuffles.
 
-### get_random
+# get_random
 
 Returns a random item from the array.
 
@@ -103,14 +103,14 @@ Returns a random item from the array.
 - Parameters
 	- `array` (Array):  The list from which to get a random item.
 
-### sortKeys
+# sortKeys
 
 > `cr`.**sortKeys**(obj)
 
 - Tham số
 	- `obj` (Object) : Đối tượng hoặc một object json
 
-### arg
+# arg
 
 Returns `false` if the specified URL parameter does not exist.
 
@@ -119,7 +119,7 @@ Returns `false` if the specified URL parameter does not exist.
 - Parameters:
 	- `sParam` (string): The URL parameter to check.
 
-### go_to
+# go_to
 
 Navigates to the specified element with optional start and done actions.
 
@@ -132,7 +132,7 @@ Navigates to the specified element with optional start and done actions.
 	- `act_start` (function): The callback function when the action starts.
 	- `act_done` (function): The callback function when the action is done.
 
-### top
+# top
 
 Similar to `cr.go_to`, but navigates to the top.
 
@@ -154,7 +154,7 @@ Similar to `cr.go_to`, but navigates to the top.
 	});
 ```
 
-### get
+# get
 Fetches HTML data from the specified URL with optional done and fail actions.
 
 > `cr`.**get**(url, act_done=null, act_fail=null)
@@ -172,7 +172,7 @@ Fetches HTML data from the specified URL with optional done and fail actions.
 		alert("Không thể tải tệp");
 	});
 ```
-### set_color_active
+# set_color_active
 
 Sets the active color.
 
@@ -185,7 +185,7 @@ Sets the active color.
 	cr.set_color_active("#FFFFFF");
 ```
 
-### set_color_btn
+# set_color_btn
 
 Sets the button color.
 
@@ -197,7 +197,7 @@ Sets the button color.
 ```javascript
 	cr.set_color_btn("#00FF00");
 ```
-### setColor
+# setColor
 Sets the color.
 
 > `cr`.**setColor**(color)
@@ -208,7 +208,7 @@ Phương thức này tương tự `cr`.**set_color_btn**
 	cr.setColor("#00FFFF");
 ```
 
-### cr.setSiteName(name)
+# cr.setSiteName(name)
 
 Sets the site name.
 
@@ -221,7 +221,7 @@ Sets the site name.
 	cr.setSiteName("Music Store");
 ```
 
-### cr.setSiteUrl(url)
+# cr.setSiteUrl(url)
 Sets the site URL. giá trị này có thể áp dụng trong chức năng show_pp và show_tos
 
 - Tham số
@@ -230,7 +230,7 @@ Sets the site URL. giá trị này có thể áp dụng trong chức năng
 ```javascript
 	cr.setSiteUrl("https://example.com");
 ```
-### setVer
+# setVer
 Sets the version to avoid cache memory issues.
 
 > `cr`.***setVer***(ver)
@@ -242,7 +242,7 @@ Sets the version to avoid cache memory issues.
 	cr.setVer("0.0.1");
 ```
 
-### download
+# download
 
 > `cr`.***download**(data,file_name,type_file='application/json');
 
