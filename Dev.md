@@ -300,3 +300,25 @@ Kiểm trang sem chuỗi dữ liệu có phải là định dạng html kh
 > `cr`.**containsHTMLTags**(str)
 - Tham số
   - `str` (string) : Chuỗi ký tự kiểm tra
+
+# msg
+
+> `cr`.**msg**(msg='',title='',icon='')
+- Tham số
+  - `msg` (string) : Nội dung hộp thoại bao gồm cả định dạng html
+  - `title` (string) : Tiêu đề hộp thoại
+  - `icon` (string) : Biểu tượng hộp thoại
+    - `success` (string) : Dấu tích thành công
+    - `error` (string) : Biểu tượng thông báo lỗi
+    - `info` (string) : Biểu tượng thông tin
+
+```javascript
+ //Basic
+ cr.msg("Add object success");
+
+ //Nomal
+ cr.msg("Add object success","Add");
+
+ //Full
+ cr.msg("Add object success","Add","success");
+```
