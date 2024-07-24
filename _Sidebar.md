@@ -14,8 +14,8 @@ Here is a list of key methods that can be quickly integrated into your web build
 	- [sortKeys](Dev#sortKeys)
 	- [setVer](Dev#setVer)
 
-- [containsHTMLTags](Dev#containsHTMLTags)
-- [msg](Dev#msg)
+  - [containsHTMLTags](Dev#containsHTMLTags)
+  - [msg](Dev#msg)
 - Methods of interaction interface with user
 	- [add_btn_top](UI#add_btn_top)
 	- [share](UI#share)
