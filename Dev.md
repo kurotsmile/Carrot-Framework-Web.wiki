@@ -293,7 +293,7 @@ Phương thức tải dữ liệu json từ một địa chỉ url, nếu 
 - Tham số 
   -  `url` (string) : Địa chỉ url dẫn tới dữ liệu json
 
-#containsHTMLTags
+# containsHTMLTags
 
 Kiểm trang sem chuỗi dữ liệu có phải là định dạng html không
 
