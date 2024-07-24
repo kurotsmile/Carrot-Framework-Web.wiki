@@ -292,3 +292,11 @@ Phương thức tải dữ liệu json từ một địa chỉ url, nếu 
 
 - Tham số 
   -  `url` (string) : Địa chỉ url dẫn tới dữ liệu json
+
+#containsHTMLTags
+
+Kiểm trang sem chuỗi dữ liệu có phải là định dạng html không
+
+> `cr`.**containsHTMLTags**(str)
+- Tham số
+  - `str` (string) : Chuỗi ký tự kiểm tra
