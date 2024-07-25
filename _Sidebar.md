@@ -15,6 +15,7 @@ Here is a list of key methods that can be quickly integrated into your web build
   - [setVer](Dev#setVer)
   - [containsHTMLTags](Dev#containsHTMLTags)
   - [msg](Dev#msg)
+  - [download_sitemap](Dev#download_sitemap)
 - Methods of interaction interface with user
 	- [add_btn_top](UI#add_btn_top)
 	- [share](UI#share)
