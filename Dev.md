@@ -322,3 +322,7 @@ Kiểm trang sem chuỗi dữ liệu có phải là định dạng html kh
  //Full
  cr.msg("Add object success","Add","success");
 ```
+
+#get_json
+
+> `cr`.**get_json**(url, act_done, act_fail = null)
