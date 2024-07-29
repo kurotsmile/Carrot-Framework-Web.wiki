@@ -30,7 +30,7 @@ Here is a list of key methods that can be quickly integrated into your web build
   - [icon](CR-Data#icon)
   - [convertISOToLocalDatetime](CR-Data#convertISOToLocalDatetime)
   - [convertLocalDatetimeToISO](CR-Data#convertLocalDatetimeToISO)
-  - CR-Data#clear_value
+  - [clear_value](CR-Data#clear_value)
 
 Các dự án liên quang
 * cr_player
