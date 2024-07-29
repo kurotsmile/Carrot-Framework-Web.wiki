@@ -39,3 +39,17 @@ var date_pub=cr_data.convertLocalDatetimeToISO('12/12/2022 00:09PM');
 	console.loger(date_pub);
 	//out: 2022-12-12T13:00:09Z
 ```
+# clear_value
+
+Trả về một object mới với các key của object và xóa đi các giá trị
+
+> `cr_data`.**clear_value(obj)**
+
+```javascript
+ var obj_car={
+   "color":"red",
+   "price":"4000dolar"
+ };
+ cr_data.clear_value(obj_car);
+ // out: car{"color":"","price":""}
+```
