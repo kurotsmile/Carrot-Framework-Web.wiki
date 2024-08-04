@@ -19,6 +19,7 @@ Here is a list of key methods that can be quickly integrated into your web build
   - [get_json](Dev#get_json)
   - [box_title](Dev#box_title)
 - Form
+  - [box](Form#box)
   - [fieldCustomer](Form#fieldCustomer)
   - [btn](Form#btn)
 - Methods of interaction interface with user
